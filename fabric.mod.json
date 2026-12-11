@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "seif_fabric_starter",
+  "version": "${version}",
+  "name": "Seif Fabric Starter",
+  "description": "A clean Fabric template for Minecraft 1.21.11 built via GitHub Actions.",
+  "authors": [
+    "Seif"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.seif.starter.SeifFabricStarter"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
